@@ -1,0 +1,25 @@
+cfms:
+  name: "CFMS site"
+  url: "https://cfms.ugent.be"
+  link: "[CFMS site](https://cfms.ugent.be)"
+  url_link: "[https://cfms.ugent.be](https://cfms.ugent.be)"
+  url_link_ext: "[https://secure9.ideaelan.com/UGhent/Public/AppLogin.aspx](https://secure9.ideaelan.com/UGhent/Public/AppLogin.aspx)"
+  email: cfms@ugent.be
+  
+ideaelan:
+  name: "Idea Elan site"
+  url: "https://www.ideaelan.com"
+  link: "[Idea Elan](https://www.ideaelan.com)"
+  url_link: "[https://www.ideaelan.com](https://www.ideaelan.com)"
+
+gifmi:
+  name: "GIfMI site"
+  url: "https://gifmi.ugent.be"
+  link: "[GIfMI](https://gifmi.ugent.be)"
+  url_link: "[https://gifmi.ugent.be](https://gifmi.ugent.be)"
+
+opsteam:
+  name: "GIfMI operational team"
+  url: "https://gifmi.ugent.be/en/people/core-gifmi-ops-team"
+  link: "[GIfMI operational team](https://gifmi.ugent.be/en/people/core-gifmi-ops-team)"
+  # url_link: "[https://gifmi.ugent.be](https://gifmi.ugent.be)"

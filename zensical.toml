@@ -1,3 +1,12 @@
+# Basic zensical.toml file
+# UGent styleguide colors
+# Custom light/dark color scheme
+# Repo example
+# Basic extensions
+# Basic features
+# GDPR proof
+# Macros
+
 [project]
 
 # Site configuration
@@ -26,19 +35,135 @@ repo_name = "GIfMI/docs"
 edit_uri = "edit/main/docs/"
 # edit_uri_template = "edit/main/docs/{path}" # default: null
 
+
 # Navigation
 ############################################
 
 # nav = [
 #   { "Get started" = "index.md" },
 #   { "Markdown in 5min" = "markdown.md" },
+#   { "Getting help" = "getting-help/index.md" },
 # ]
+
+nav = [
+  { "Home" = "index.md" },
+
+  { "CFMS" = [
+    "cfms/index.md",
+    { "Getting started" = [
+      { "What is a CFMS" = "cfms/getting_started/what_is_cfms.md" },
+      { "Basic concepts" = "cfms/getting_started/basic_concepts.md" },
+      { "Lab workflow" = "cfms/getting_started/lab_workflow.md" },
+    ] },
+
+    { "Support" = [
+      { "Resources" = "cfms/support/resources.md" },
+      { "Getting help" = "cfms/support/getting_help.md" },
+    ] },
+
+    { "For the User" = [
+      { "Register in the CFMS" = "cfms/user/register_in_cfms.md" },
+      { "Request access" = [
+        { "Access request steps" = "cfms/user/access/index.md" },
+        { "Lab Access" = "cfms/user/access/lab_access.md" },
+        { "Facility Access" = "cfms/user/access/facility_access.md" },
+        { "Instrument Access" = "cfms/user/access/instrument_access.md" },
+      ] },
+
+      { "Working as a User" = [
+        { "Main Page" = "cfms/user/functions/main_page.md" },
+        { "My HomePage" = "cfms/user/functions/myhomepage.md" },
+        { "Instruments" = "cfms/user/functions/instruments_page.md" },
+        { "User Wizard" = "cfms/user/functions/user_wizard.md" },
+      ] },
+
+      { "Reservations" = "cfms/user/reservations/reservations.md" },
+    # { "Request services" = "user/functions/services_page.md" },
+    # { "Supplies" = "user/functions/supplies_page.md" },
+
+      { "Reports" = "cfms/user/reports/reports.md" },
+
+    ] },
+
+    { "For PI/Lab Admin" = [
+    
+      { "Getting started as PI/Lab Admin" = "cfms/pi/getting_started/getting_started_as_pi_labadmin.md" },
+    
+      { "Lab Management" = [
+        { "Create a Lab" = "cfms/pi/lab_setup/create_a_lab.md" },
+        { "Request Facility Access" = "cfms/pi/lab_setup/request_facility_access.md" },
+        { "Complete Lab Information" = "cfms/pi/lab_setup/complete_lab_information.md" },
+        { "Add Account Codes" = "cfms/pi/lab_setup/add_account_codes.md" },
+        { "Configure Lab Settings" = "cfms/pi/lab_setup/configure_lab_settings.md" },
+      ] },
+
+      { "User Management" = [
+        { "User Membership" = "cfms/pi/user_management/user_membership.md" },
+        { "Assign Account Codes to Users" = "cfms/pi/user_management/assign_account_code_user.md" },
+        { "Assign a Lab Admin" = "cfms/pi/user_management/assign_lab_admin.md" },
+      ] },
+    
+      { "Invoice Management" = [
+        { "Open Invoices" = "cfms/pi/invoice_management/open_invoices.md" },
+        { "Reviewing Invoices" = "cfms/pi/invoice_management/review_invoices.md" },
+        { "Approve Invoices" = "cfms/pi/invoice_management/approve_invoices.md" },
+      ] },
+    
+      { "Reports" = "cfms/pi/reports/reports.md" },
+
+      { "Working as a PI/Lab Admin" = [
+        { "My HomePage" = "cfms/pi/functions/main_page.md" },
+        { "Inbox" =   "cfms/pi/functions/inbox.md"  },
+      ] },
+    ] },
+  ]},
+  
+#    { "Documents" = "documents/index.md" },
+#    { "Equipment" = [
+#        "equipment/index.md",
+#        { "The BOX" = "equipment/the_box/index.md" },
+#        { "Stimulus PC" = "equipment/stimulus_pc/index.md" },
+#        { "Visual System" = [
+#            "equipment/visual_system/index.md",
+#            { "Audio/Video Switch" = "equipment/visual_system/avs.md" },
+#            { "LCD monitor" = "equipment/visual_system/lcd_monitor.md" },
+#        ] },
+#        { "Audio System" = [
+#            "equipment/audio_system/index.md",
+#        ] },
+#        { "Response Systems" = [
+#            "equipment/response_system/index.md",
+#        ] },
+#        { "Scanner trigger" = [
+#            "equipment/scanner_trigger/index.md",
+#            { "Trigger Controller" = "equipment/scanner_trigger/trigger_controller_custom.md" },
+#        ] },
+#        { "Eyetracker" = [
+#            "equipment/eyetracker/index.md",
+#        ] },
+#        { "Physiological monitoring" = [
+#            "equipment/physio/index.md",
+#        ] },
+#        { "Elastography" = [
+#            "equipment/elastography/index.md",
+#        ] },
+#        { "Local Area Network" = [
+#            "equipment/network/index.md",
+#        ] },
+#    ] },
+#    { "Toolbox" = [
+#        "toolbox/index.md",
+#        { "CoolTerm" = "toolbox/coolterm.md" },
+#    ] },
+#     { "Getting help" = "getting-help/index.md" },
+]
 
 # Extra resoures
 ############################################
 
 extra_css = ["stylesheets/extra.css"]
 # extra_javascript = ["javascripts/extra.js"]
+
 
 # Extra Project Metadata & Cookie Consent
 ############################################
@@ -61,7 +186,6 @@ actions = [
   "manage", 
 ]
 
-
 # [[project.extra.social]]
 # icon = "fontawesome/brands/github"
 # link = "https://github.com/user/repo"
@@ -81,7 +205,6 @@ logo = "assets/logo/logo_transp.png"
 favicon = "assets/logo/logo_transp.png"
 
 language = "en"
-scheme = "gifmi"
 
 features = [
   # --- Announcements ---
@@ -102,7 +225,7 @@ features = [
   
   # --- Navigation & Sidebar ---
   "navigation.footer",         # Display Previous / Next page links in the bottom footer
-  # "navigation.expand",         # Expand all collapsible subsections in the left sidebar by default
+  "navigation.expand",         # Expand all collapsible subsections in the left sidebar by default
   #"navigation.indexes",        # Allow section index pages (index.md) to be attached directly to section titles
   "navigation.instant",        # Enable instant XHR page loading without full browser reloads (SPA-like behavior)
   "navigation.instant.prefetch", # Pre-fetch pages in the background when hovering over links (requires navigation.instant)
@@ -122,7 +245,7 @@ features = [
 
   # --- Table of Contents (Right Sidebar) ---
   "toc.follow",                # Automatically scroll the right-hand Table of Contents sidebar to keep the active heading in view
-  "toc.integrate",             # Merge the right-hand Table of Contents directly into the left-hand navigation sidebar
+  #"toc.integrate",             # Merge the right-hand Table of Contents directly into the left-hand navigation sidebar
 ]
 
 # [project.theme.font]
@@ -132,6 +255,7 @@ features = [
 # System preference
 [[project.theme.palette]]
 media = "(prefers-color-scheme)"
+scheme = "gifmi" #
 toggle.icon = "lucide/sun-moon"
 toggle.name = "Switch to light mode"
 
@@ -210,4 +334,23 @@ pymdownx.tabbed.combine_header_slug = true
 pymdownx.tasklist.custom_checkbox = true # Interactive checkboxes in lists (- [x])
 pymdownx.tilde = {}             # Strikethrough syntax (~~text~~)
 
-#"zensical.directives" = {}      # Enable zensical directives functionality
+# # zensical.directives = {}      # Enable zensical directives functionality
+
+[project.markdown_extensions.plantuml_markdown]
+server = "http://www.plantuml.com/plantuml"
+format = "svg_inline"
+
+[project.markdown_extensions."zensical.extensions.macros"]
+include_yaml = [
+  "data/abbr.yml",
+  "data/people.yml",
+  "data/url.yml",
+]
+
+[project.markdown_extensions."zensical.extensions.table_reader"]
+
+# Plugins
+############################################
+
+[project.plugins.callouts]
+

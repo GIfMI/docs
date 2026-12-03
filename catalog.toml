@@ -27,15 +27,14 @@ gifmidocs.link = "[GIfMI Documentation Hub](https://gifmi.github.io/docs)"
 gifmidocs.url_link = "[https://gifmi.github.io/docs](https://gifmi.github.io/docs)"
 
 # --- Roles ---
-gifmi.role.facadmin = "facility admin"
-gifmi.role.engineer = "techical support engineer"
-gifmi.role.assistant = "research assistant"
-gifmi.role.safety = "MRI safety responsable"
-
+role.facadmin = "facility admin"
+role.engineer = "techical support engineer"
+role.assistant = "research assistant"
+role.safety = "MRI safety responsable"
 
 # --- Abbreviations ---
-abbr.gifmi = "Ghent Institute for Functional and Metabolic Imaging"
-abbr.ugent = "Ghent University"
-abbr.uzgent = "Ghent University Hospital"
-abbr.cfms = "Core Facility Management System"
-abbr.dochub = "GIfMI Documentation Hub"
+abbre.gifmi = "Ghent Institute for Functional and Metabolic Imaging"
+abbre.ugent = "Ghent University"
+abbre.uzgent = "Ghent University Hospital"
+abbre.cfms = "Core Facility Management System"
+abbre.dochub = "GIfMI Documentation Hub"

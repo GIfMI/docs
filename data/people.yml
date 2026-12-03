@@ -1,0 +1,34 @@
+staff:
+  pup:
+    name: John Doe
+    title: Prof. Dr. Ir.
+    full: Prof. Dr. Ir. John Doe
+    email: john.doe@@foo.bar
+    phone: +32 555 55 55 55
+    position: Operational director
+    function: MR physicist
+    img: assets/img/staff_jodoe.png
+    slug: john-doe
+    short: jodoe
+  bos:
+    name: Jane Doe
+    title: MSc. BMIT.
+    full: MSc. BMIT. Jane Doe
+    email: jane.doe@foo.bar
+    phone: +32 555 55 55 55
+    position: Research assistant
+    function: Medical imager
+    img: assets/img/staff_jadoe.png
+    slug: jane-doe
+    short: jadoe
+  vdp:
+    name: Jim Doe
+    title: MSc. Ing.
+    full: MSc. Ing. Jim Doe
+    email: jim.doe@foo.bar
+    phone: +32 555 55 55 55
+    position: Site manager
+    function: Support engineer
+    img: assets/img/staff_jidoe.png
+    slug:  jim-doe
+    short: jidoe
