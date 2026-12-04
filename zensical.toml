@@ -49,7 +49,7 @@ nav = [
   { "Home" = "index.md" },
 
   { "CFMS" = [
-    "cfms/index.md",
+    #"cfms/index.md",
     { "Getting started" = [
       { "What is a CFMS" = "cfms/getting_started/what_is_cfms.md" },
       { "Basic concepts" = "cfms/getting_started/basic_concepts.md" },
@@ -70,6 +70,12 @@ nav = [
         { "Instrument Access" = "cfms/user/access/instrument_access.md" },
       ] },
 
+      { "Reservations" = "cfms/user/reservations/reservations.md" },
+    # { "Request services" = "user/functions/services_page.md" },
+    # { "Supplies" = "user/functions/supplies_page.md" },
+
+      { "Reports" = "cfms/user/reports/reports.md" },
+      
       { "Working as a User" = [
         { "Main Page" = "cfms/user/functions/main_page.md" },
         { "My HomePage" = "cfms/user/functions/myhomepage.md" },
@@ -77,11 +83,7 @@ nav = [
         { "User Wizard" = "cfms/user/functions/user_wizard.md" },
       ] },
 
-      { "Reservations" = "cfms/user/reservations/reservations.md" },
-    # { "Request services" = "user/functions/services_page.md" },
-    # { "Supplies" = "user/functions/supplies_page.md" },
 
-      { "Reports" = "cfms/user/reports/reports.md" },
 
     ] },
 
@@ -117,7 +119,7 @@ nav = [
       ] },
     ] },
   ]},
-  
+
 #    { "Documents" = "documents/index.md" },
 #    { "Equipment" = [
 #        "equipment/index.md",
