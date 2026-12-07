@@ -229,9 +229,9 @@ features = [
   "navigation.footer",         # Display Previous / Next page links in the bottom footer
   "navigation.expand",         # Expand all collapsible subsections in the left sidebar by default
   #"navigation.indexes",        # Allow section index pages (index.md) to be attached directly to section titles
-  "navigation.instant",        # Enable instant XHR page loading without full browser reloads (SPA-like behavior)
-  "navigation.instant.prefetch", # Pre-fetch pages in the background when hovering over links (requires navigation.instant)
-  "navigation.instant.progress", # Display a thin loading progress bar at the top during slow instant page transitions
+#  "navigation.instant",        # Enable instant XHR page loading without full browser reloads (SPA-like behavior)
+#  "navigation.instant.prefetch", # Pre-fetch pages in the background when hovering over links (requires navigation.instant)
+#  "navigation.instant.progress", # Display a thin loading progress bar at the top during slow instant page transitions
   "navigation.path",           # Render breadcrumb navigation above the page title
   "navigation.prune",          # Only render visible navigation items in the HTML to speed up builds on very large sites
  # "navigation.sections",       # Render top-level sidebar items as bold, non-collapsible section headers
